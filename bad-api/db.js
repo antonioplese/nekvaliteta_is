@@ -2,10 +2,10 @@
 var mysql = require("mysql");
 console.log("starting db connection maybe");
 global.badDbConnection = mysql.createConnection({
-    host: "ucka.veleri.hr",
-    user: "aplese",
-    password: "11", // never secure
-    database: "aplese"
+    host: "",
+    user: "",
+    password: "", // never secure
+    database: ""
 });
 
 // connect and slam some queries without checks
